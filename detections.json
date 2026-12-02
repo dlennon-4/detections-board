@@ -9842,20 +9842,6 @@
     "dateAdded": "11-20-2025"
   },
   {
-    "detectionID": "CY-0434",
-    "name": "Suspicious Handle Request to Sensitive Object",
-    "description": "The Suspicious Handle Request to Sensitive Object rules are used to identify suspicious activity with handle requests to sensitive Windows objects. Any one or more of these will trigger the Suspicious Handle Request to Sensitive Object alert type.",
-    "defaultStatus": "Not Active",
-    "killChainStage": "Propagation",
-    "mitreTactic": "Credential Access",
-    "mitreTacticID": "TA0006",
-    "mitreTechnique": "OS Credential Dumping",
-    "mitreTechniqueID": "T1003",
-    "connector": "N/A",
-    "tool": "Stellar Cyber",
-    "dateAdded": "01-01-2025"
-  },
-  {
     "detectionID": "CY-0675",
     "name": "Suspicious LDAP Search Request",
     "description": "A suspicious LDAP search request was observed for the first time. This behavior indicates that an attacker might be attempting to collect information from the Active Directory (AD) service.",
@@ -10439,6 +10425,20 @@
     "mitreTacticID": "TA0043",
     "mitreTechnique": "Active Scanning",
     "mitreTechniqueID": "T1595",
+    "connector": "N/A",
+    "tool": "Stellar Cyber",
+    "dateAdded": "01-01-2025"
+  },
+  {
+    "detectionID": "CY-0434",
+    "name": "Suspicious Windows Active Directory Operation",
+    "description": "The Suspicious Handle Request to Sensitive Object rules are used to identify suspicious activity with handle requests to sensitive Windows objects. Any one or more of these will trigger the Suspicious Handle Request to Sensitive Object alert type.",
+    "defaultStatus": "Not Active",
+    "killChainStage": "Propagation",
+    "mitreTactic": "Credential Access",
+    "mitreTacticID": "TA0006",
+    "mitreTechnique": "OS Credential Dumping",
+    "mitreTechniqueID": "T1003",
     "connector": "N/A",
     "tool": "Stellar Cyber",
     "dateAdded": "01-01-2025"
