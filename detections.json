@@ -9800,6 +9800,20 @@
     "dateAdded": "03-30-2026"
   },
   {
+    "detectionID": "CY-1458",
+    "name": "Suspicious Entra ID Device Registration via ROADtools or GraphSpy",
+    "description": "A potentially unauthorized Entra ID device registration associated with device code phishing, ROADtools, and GraphSpy was detected.",
+    "defaultStatus": "Active",
+    "killChainStage": "Initial Attempts",
+    "mitreTactic": "Initial Access",
+    "mitreTacticID": "TA0001",
+    "mitreTechnique": "Phishing",
+    "mitreTechniqueID": "T1566",
+    "connector": "Office 365",
+    "tool": "Stellar Cyber",
+    "dateAdded": "12-10-2026"
+  },
+  {
     "detectionID": "CY-0785",
     "name": "Suspicious File Creation By Web Server Process",
     "description": "Detects the creation of unexpected files by the web server process w3wp.exe following asp.net machine key compromise.",
