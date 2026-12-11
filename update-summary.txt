@@ -1,9 +1,8 @@
 🛠 Detections Update Summary
 ----------------------------
-🆕 New Detections: 1
+🆕 New Detections: 0
 ✏️ Updated Detections: 0
 🗑️ Deleted Detections: 0
 🟡 Awaiting Approval: 51
 
 📋 Details:
-🆕 New: Suspicious Entra ID Device Registration via ROADtools or GraphSpy (ID: CY-1458) Added on: 12-10-2026
