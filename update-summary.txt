@@ -1,8 +1,9 @@
 🛠 Detections Update Summary
 ----------------------------
-🆕 New Detections: 0
+🆕 New Detections: 1
 ✏️ Updated Detections: 0
 🗑️ Deleted Detections: 0
 🟡 Awaiting Approval: 51
 
 📋 Details:
+🆕 New: IIS Worker Spawning Suspicious Process (ID: CY-1459) Added on: 12-12-2026

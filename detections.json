@@ -4956,6 +4956,20 @@
     "dateAdded": "12-22-2025"
   },
   {
+    "detectionID": "CY-1459",
+    "name": "IIS Worker Spawning Suspicious Process",
+    "description": "Detects IIS worker processes spawning command shells, scripting interpreters, recon utilities, or potentially malicious binaries.",
+    "defaultStatus": "Active",
+    "killChainStage": "Persistent Foothold",
+    "mitreTactic": "Execution",
+    "mitreTacticID": "TA0002",
+    "mitreTechnique": "Command and Scripting Interpreter",
+    "mitreTechniqueID": "T1059",
+    "connector": "N/A",
+    "tool": "Stellar Cyber",
+    "dateAdded": "12-12-2026"
+  },
+  {
     "detectionID": "CY-0463",
     "name": "Impacket PsExec Execution",
     "description": "The Impacket PsExec Execution rules detect suspicious SMB traffic related to Impacket PsExec execution. Any one or more of these will trigger the Impacket PsExec Execution alert type.",
